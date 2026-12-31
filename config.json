@@ -1,0 +1,12 @@
+{
+  "ServerUrl": "https://munzur-vadi-gida.vercel.app/",
+  "IsSoundEnabled": true,
+  "IsBalloonEnabled": true,
+  "BringToFrontOnNewOrder": false,
+  "FlashTaskbarOnNewOrder": true,
+  "AutoOpenExcelOnNewOrder": false,
+  "PollIntervalSeconds": 3,
+  "MinimizeToTray": true,
+  "AlwaysOnTop": false,
+  "StartWithWindows": false
+}

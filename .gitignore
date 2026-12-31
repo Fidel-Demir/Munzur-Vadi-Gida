@@ -1,0 +1,11 @@
+node_modules/
+.next/
+venv/
+.venv/
+bin/
+obj/
+dist/
+build/
+*.apk
+*.exe
+*geçici*
